@@ -1,0 +1,9 @@
+[PRODUCTS]
+
+001,Dog,Pets
+[STOCKS]
+
+001,Dog,Pets
+[SUPPLIERS]
+
+[SALES]
